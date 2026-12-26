@@ -7,6 +7,7 @@ App Store). The app's own source repository is private, so these live here, publ
 |---|---|
 | Privacy Policy | https://danteata.github.io/brainigo-legal/ |
 | Terms of Use | https://danteata.github.io/brainigo-legal/terms/ |
+| Keeping learners safe (safeguarding) | https://danteata.github.io/brainigo-legal/safeguarding/ |
 | Delete your account | https://danteata.github.io/brainigo-legal/delete-account/ |
 
 ## Editing
